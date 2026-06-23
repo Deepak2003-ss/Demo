@@ -4,5 +4,7 @@ class Demo{
         int b=10;
         int c=a+b;
         System.out.println(c);
+        int d=c+a;
+        System.out.println(d);
     }
 }
